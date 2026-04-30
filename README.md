@@ -12,6 +12,13 @@
 Problem Statement: 벤츠의 연도별(2020–2025) 판매 데이터 분석을 통해 럭셔리 EV 시장의 전환 임계점과 가격 민감도를 파악하고, 제네시스가 공략 가능한 가격 구간 식별
 
 ---
+#### Data Processing & Availability
+
+[Kaggle의 원본 데이터셋](https://www.kaggle.com/datasets/dhrubangtalukdar/mercedes-global-car-sales-2020-2025)을 기반으로 합니다.
+1. **Data Cleaning**: 1,213만 건의 실거래 데이터 중 분석 오류를 유발하는 'EQ 시리즈'의 중복 집계 문제를 해결했습니다.
+2. **Efficiency**: 1.2GB에 달하는 CSV 데이터를 70% 이상 압축하고 로딩 속도를 높인 **Parquet** 포맷으로 가공했습니다.
+3. **Derived Metrics**: 가격 탄력성(PED) 및 세그먼트별 전동화 비중 지표를 새롭게 산출하여 포함했습니다.
+---
 
 ## Tech Stack
 - Language: Python 3.13
