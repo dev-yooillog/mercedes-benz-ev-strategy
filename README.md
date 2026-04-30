@@ -3,7 +3,7 @@
 
 ---
 
-## Problem Statement
+## Project Overview
 
 프로젝트 기간: 2026.03.15 ~ 2026.04.20 (5주)  
 
